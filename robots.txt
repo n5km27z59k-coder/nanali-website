@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nanali-eg.netlify.app/sitemap.xml
