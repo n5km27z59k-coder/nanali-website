@@ -22,7 +22,7 @@
 let createClient = null; try { ({ createClient } = await import("https://esm.sh/@supabase/supabase-js@2")); } catch (error) { console.warn('Account service library is unavailable; sign-up remains disabled.', error); }
 // These are browser-safe Supabase values. Never put a service-role key here.
 const SUPABASE_URL = "https://sqsdctvnihpkxowuujwx.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_E6a71E3tsHk-HOLdYXA_3kNsaBIl";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_E6a71E3tsHk-HOLdWDuYXA_3kNsaBIl";
 const authClient = !createClient || SUPABASE_URL.includes("YOUR_PROJECT_REF") || SUPABASE_PUBLISHABLE_KEY.includes("YOUR_")
   ? null
   : createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
